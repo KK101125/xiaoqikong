@@ -1,0 +1,135 @@
+/* 全局默认样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f9f4;
+    font-family: "微软雅黑", sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 导航栏 */
+.nav {
+    background-color: #4daa7b;
+    width: 100%;
+}
+
+/* 弹性布局 */
+.nav-wrap {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 72px;
+    padding: 0;
+}
+
+.logo {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+/* 导航链接容器 - 推到最右边 */
+.nav-links {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    height: 100%;
+}
+
+/* 字体和宽度 */
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0 18px;
+    height: 68px;
+    line-height: 68px;
+    display: inline-block;
+    font-size: 22px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: #368c5e;
+}
+
+/* 内容容器 */
+.main {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+}
+
+/* 通用标题样式 */
+.title {
+    font-size: 32px;
+    color: #368c5e;
+    margin: 50px 30px 30px;
+    border-left: 5px solid #48a878;
+    padding-left: 20px;
+    font-weight: bold;
+}
+
+/* 区域标题 - 居中带装饰线（共用） */
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 50px auto 30px;
+    max-width: 1280px;
+    padding: 0 30px;
+}
+
+.section-title-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #48a878, transparent);
+    max-width: 120px;
+}
+
+.section-title-icon {
+    font-size: 20px;
+    color: #48a878;
+}
+
+.section-title h3 {
+    font-size: 28px;
+    color: #368c5e;
+    margin: 0;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+/* 页脚 */
+.footer {
+    width: 100%;
+    background: #368c5e;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    margin-top: 60px;
+}

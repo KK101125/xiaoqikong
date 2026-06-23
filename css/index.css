@@ -1,0 +1,241 @@
+/* 页面横幅 */
+.page-banner {
+    width: 100%;
+    height: 75vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.page-banner img,
+.page-banner video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 顶部轮播图 */
+.banner {
+    width: 100%;
+    height: 75vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.banner-slides {
+    display: flex;
+    width: 400%;
+    height: 100%;
+    transform: translateX(0);
+    transition: transform 0.5s ease;
+}
+
+.banner-slides img {
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.banner-indicators {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 14px;
+    z-index: 10;
+}
+
+/* 首页轮播图的指示器圆点 */
+.indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.indicator.active {
+    background-color: #fff;
+}
+
+/* 景区简介 - 白色背景卡片布局 */
+.intro-wrap {
+    background-color: #ffffff;
+    margin: 0 0 50px;
+    width: 100%;
+    padding: 30px 60px 40px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.intro-subtitle {
+    font-size: 22px;
+    color: #368c5e;
+    margin: 0 0 20px 0;
+    padding-left: 14px;
+    border-left: 4px solid #48a878;
+    font-weight: bold;
+}
+
+.intro-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.intro-main .intro-img {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.intro-main .intro-img img {
+    width: 100%;
+    height: auto;
+    max-height: 333px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+    display: block;
+}
+
+.intro-main .intro-img img:hover {
+    transform: translateY(-4px) scale(1.01);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.intro-main .intro-text {
+    font-size: 20px;
+    color: #444;
+    line-height: 1.8;
+    width: 100%;
+    text-indent: 2em;
+}
+
+.intro-main .intro-text p {
+    margin: 0;
+}
+
+/* 通用标题样式 - 带左边框 */
+.title2 {
+    font-size: 32px;
+    color: #368c5e;
+    margin: 50px auto 30px;
+    max-width: 1280px;
+    padding: 0 30px;
+    border-left: 5px solid #48a878;
+    padding-left: 20px;
+    font-weight: bold;
+}
+
+/* 景点推荐区 - 两列网格布局（通用） */
+.spots-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 30px auto 60px;
+    max-width: 1280px;
+    width: calc(100% - 60px);
+    justify-content: center;
+}
+
+.spot-card {
+    overflow: hidden;
+}
+
+.spot-img {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+/* 首页景点推荐区 - 三列网格布局 */
+.page-index .spots-wrap {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.page-index .spot-img {
+    height: 167px;
+}
+
+/* 景点介绍页 - 两列网格布局，卡片内左图右文 */
+.page-scenic .spots-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.page-scenic .spot-card {
+    display: flex;
+    gap: 15px;
+}
+
+.page-scenic .spot-img {
+    width: 45%;
+    height: 150px;
+    flex-shrink: 0;
+}
+
+.page-scenic .spot-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-scenic .spot-title {
+    position: static;
+    font-size: 18px;
+    color: #368c5e;
+    text-shadow: none;
+    margin: 0 0 8px 0;
+}
+
+.spot-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.spot-img img:hover {
+    transform: scale(1.05);
+}
+
+.spot-title {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    font-size: 22px;
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    margin: 0;
+}
+
+
+.spot-text p {
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.spot-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #4daa7b;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.spot-link:hover {
+    color: #368c5e;
+}

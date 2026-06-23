@@ -1,0 +1,238 @@
+/* 美食推荐页 - 页面横幅 */
+.food-banner {
+    width: 100%;
+    height: 75vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.food-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.food-banner::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.banner-text {
+    font-size: 180px;
+    font-weight: bold;
+    color: #368c5e;
+    font-family: "Ma Shan Zheng", "楷体", "STKaiti", "KaiTi", serif;
+    letter-spacing: 30px;
+    position: absolute;
+    z-index: 2;
+}
+
+.banner-text-white {
+    font-size: 180px;
+    font-weight: bold;
+    color: #fff;
+    font-family: "Ma Shan Zheng", "楷体", "STKaiti", "KaiTi", serif;
+    letter-spacing: 30px;
+    position: absolute;
+    z-index: 1;
+    transform: rotate(5deg);
+}
+/*黔所文字调整*/
+.banner-text-top-left {
+    top: 15%;
+    left: 20%;
+}
+
+.banner-text-bottom-right {
+    bottom: 5%;
+    right: 25%;
+}
+/* 页面简介*/
+.food-intro {
+    max-width: 1280px;
+    width: calc(100% - 60px);
+    margin: 0 auto 40px;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.8;
+    text-indent: 2em;
+}
+
+/* 美食卡片网格 - 3列 */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    width: calc(100% - 60px);
+    margin: 0 auto 60px;
+}
+
+/* 单张美食卡片 */
+.food-card {
+    background: #fff;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    height: 320px;
+}
+
+.food-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.food-card-img {
+    width: 100%;
+    flex: 3;
+    overflow: hidden;
+}
+
+.food-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.food-card:hover .food-card-img img {
+    transform: scale(1.08);
+}
+
+.food-card-content {
+    padding: 18px 16px 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.food-card-content h4 {
+    font-size: 18px;
+    color: #368c5e;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.food-card-content p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* 卡片叠放展示区 */
+.card-stack {
+    max-width: 1000px;
+    width: calc(100% - 60px);
+    margin: 0 auto 60px;
+}
+
+.card-stack-title {
+    font-size: 24px;
+    color: #368c5e;
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.card-stack-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 280px;
+    gap: 0;
+}
+
+.stack-card {
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.stack-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.stack-card-1 {
+    width: 60px;
+    height: 180px;
+}
+
+.stack-card-2 {
+    width: 70px;
+    height: 200px;
+}
+
+.stack-card-3 {
+    width: 80px;
+    height: 220px;
+}
+
+.stack-card-4 {
+    width: 100px;
+    height: 240px;
+}
+
+.stack-card-5 {
+    width: 320px;
+    height: 280px;
+}
+
+.stack-card-6 {
+    width: 100px;
+    height: 240px;
+}
+
+.stack-card-7 {
+    width: 80px;
+    height: 220px;
+}
+
+.stack-card-8 {
+    width: 70px;
+    height: 200px;
+}
+
+.stack-card-9 {
+    width: 60px;
+    height: 180px;
+}
+
+.card-stack-container:hover .stack-card {
+    width: 80px;
+    height: 200px;
+}
+
+.card-stack-container:hover .stack-card:hover {
+    width: 320px;
+    height: 280px;
+    z-index: 10;
+}

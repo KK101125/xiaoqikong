@@ -1,0 +1,193 @@
+/* 指南详情页通用样式 */
+
+/* 顶部大图 */
+.guide-detail-banner {
+    width: 100%;
+    height: 75vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.guide-detail-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.guide-detail-banner::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.4));
+}
+
+.guide-detail-title {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    z-index: 10;
+    color: #fff;
+    font-size: 36px;
+    font-weight: bold;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* 详情内容区 */
+.guide-detail-wrap {
+    margin: 40px auto 50px;
+    max-width: 1280px;
+    width: calc(100% - 60px);
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px 50px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.guide-section {
+    margin-bottom: 40px;
+}
+
+.guide-section:last-child {
+    margin-bottom: 0;
+}
+
+.guide-section h4 {
+    font-size: 24px;
+    color: #368c5e;
+    margin-bottom: 18px;
+    padding-left: 14px;
+    border-left: 5px solid #48a878;
+    font-weight: bold;
+}
+
+.guide-section p {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.8;
+    text-indent: 2em;
+    margin-bottom: 16px;
+}
+
+/* 列表样式 */
+.guide-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.guide-list li {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.8;
+    padding-left: 32px;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.guide-list li::before {
+    content: '❖';
+    position: absolute;
+    left: 0;
+    color: #48a878;
+    font-size: 18px;
+}
+
+/* 详情图片 */
+.guide-detail-img {
+    width: 100%;
+    margin: 30px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.guide-detail-img img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.guide-detail-img img:hover {
+    transform: scale(1.03);
+}
+
+/* 提示框 */
+.info-box {
+    background: #f0f9f4;
+    border-left: 5px solid #4daa7b;
+    padding: 24px 30px;
+    border-radius: 0 14px 14px 0;
+    margin: 30px 0;
+}
+
+.info-box h5 {
+    font-size: 20px;
+    color: #368c5e;
+    margin-bottom: 14px;
+}
+
+.info-box p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+    text-indent: 0;
+    margin-bottom: 10px;
+}
+
+.info-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* 费用表格 */
+.fee-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+}
+
+.fee-table th,
+.fee-table td {
+    font-size: 15px;
+    color: #444;
+    padding: 12px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.fee-table th {
+    background: #f0f9f4;
+    color: #368c5e;
+    font-weight: bold;
+}
+
+.fee-table tr:hover td {
+    background: #fafafa;
+}
+
+/* 返回指南列表 */
+.back-bar {
+    margin: 0 auto 30px;
+    max-width: 1280px;
+    width: calc(100% - 60px);
+    text-align: center;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 12px 32px;
+    background: #4daa7b;
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.btn-back:hover {
+    background: #368c5e;
+}
