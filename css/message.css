@@ -145,3 +145,61 @@ body {
 .btn-reset:hover {
     background: #f0f9f4;
 }
+
+@media (max-width: 768px) {
+    .banner {
+        height: 44vh;
+        min-height: 250px;
+    }
+
+    .banner-title-left,
+    .banner-title-right {
+        left: 24px;
+        font-size: 38px;
+    }
+
+    .banner-title-left {
+        top: 34%;
+    }
+
+    .banner-title-right {
+        top: 52%;
+    }
+
+    .banner-subtitle {
+        right: 18px;
+        bottom: 18px;
+        left: 18px;
+        font-size: 14px;
+        text-align: right;
+    }
+
+    .message-box {
+        width: calc(100% - 32px);
+        margin: 0 auto 36px;
+        padding: 24px 16px;
+        border-radius: 10px;
+    }
+
+    .form-btns {
+        gap: 12px;
+    }
+
+    .btn-submit,
+    .btn-reset {
+        flex: 1;
+        padding: 12px 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .banner {
+        height: 40vh;
+        min-height: 220px;
+    }
+
+    .banner-title-left,
+    .banner-title-right {
+        font-size: 32px;
+    }
+}

@@ -185,3 +185,67 @@
 .btn-back:hover {
     background: #368c5e;
 }
+
+@media (max-width: 768px) {
+    .spot-banner {
+        height: 46vh;
+        min-height: 260px;
+    }
+
+    .spot-banner-title {
+        left: 18px;
+        bottom: 24px;
+        font-size: 30px;
+    }
+
+    .detail-wrap {
+        width: calc(100% - 32px);
+        margin: 28px auto 36px;
+        padding: 24px 18px;
+        border-radius: 10px;
+    }
+
+    .detail-section {
+        margin-bottom: 28px;
+    }
+
+    .detail-section h4 {
+        font-size: 22px;
+        margin-bottom: 14px;
+    }
+
+    .detail-section p,
+    .feature-list li,
+    .tip-box p {
+        font-size: 14px;
+    }
+
+    .detail-img {
+        margin: 22px 0;
+        border-radius: 10px;
+    }
+
+    .detail-img img {
+        height: 220px;
+    }
+
+    .tip-box {
+        padding: 18px 16px;
+        border-radius: 0 10px 10px 0;
+    }
+
+    .back-bar {
+        width: calc(100% - 32px);
+    }
+}
+
+@media (max-width: 420px) {
+    .spot-banner {
+        height: 40vh;
+        min-height: 220px;
+    }
+
+    .spot-banner-title {
+        font-size: 26px;
+    }
+}

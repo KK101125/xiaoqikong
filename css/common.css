@@ -13,6 +13,7 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    overflow-x: hidden;
 }
 
 /* 导航栏 */
@@ -132,4 +133,84 @@ body {
     padding: 20px 0;
     font-size: 14px;
     margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+    .nav-wrap {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 8px 10px 10px;
+    }
+
+    .logo {
+        padding-left: 0;
+        margin-bottom: 8px;
+    }
+
+    .logo img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .nav-links {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .nav-links a {
+        height: 36px;
+        line-height: 36px;
+        padding: 0 10px;
+        font-size: 15px;
+        border-radius: 6px;
+    }
+
+    .main {
+        overflow-x: hidden;
+    }
+
+    .title {
+        font-size: 24px;
+        margin: 32px 16px 20px;
+        padding-left: 12px;
+    }
+
+    .section-title {
+        gap: 8px;
+        margin: 34px auto 20px;
+        padding: 0 14px;
+    }
+
+    .section-title-line {
+        max-width: 42px;
+    }
+
+    .section-title-icon {
+        font-size: 16px;
+    }
+
+    .section-title h3 {
+        font-size: 22px;
+        padding: 0 4px;
+        white-space: nowrap;
+    }
+
+    .footer {
+        margin-top: 36px;
+        padding: 16px 12px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 420px) {
+    .nav-links a {
+        font-size: 14px;
+        padding: 0 8px;
+    }
 }

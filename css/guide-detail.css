@@ -191,3 +191,74 @@
 .btn-back:hover {
     background: #368c5e;
 }
+
+@media (max-width: 768px) {
+    .guide-detail-banner {
+        height: 46vh;
+        min-height: 260px;
+    }
+
+    .guide-detail-title {
+        left: 18px;
+        bottom: 24px;
+        font-size: 28px;
+    }
+
+    .guide-detail-wrap {
+        width: calc(100% - 32px);
+        margin: 28px auto 36px;
+        padding: 24px 18px;
+        border-radius: 10px;
+        overflow-x: auto;
+    }
+
+    .guide-section {
+        margin-bottom: 28px;
+    }
+
+    .guide-section h4 {
+        font-size: 21px;
+        margin-bottom: 14px;
+    }
+
+    .guide-section p,
+    .guide-list li,
+    .info-box p,
+    .fee-table th,
+    .fee-table td {
+        font-size: 14px;
+    }
+
+    .guide-detail-img {
+        margin: 22px 0;
+        border-radius: 10px;
+    }
+
+    .guide-detail-img img {
+        height: 220px;
+    }
+
+    .info-box {
+        padding: 18px 16px;
+        border-radius: 0 10px 10px 0;
+    }
+
+    .fee-table {
+        min-width: 520px;
+    }
+
+    .back-bar {
+        width: calc(100% - 32px);
+    }
+}
+
+@media (max-width: 420px) {
+    .guide-detail-banner {
+        height: 40vh;
+        min-height: 220px;
+    }
+
+    .guide-detail-title {
+        font-size: 24px;
+    }
+}
